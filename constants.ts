@@ -1,0 +1,333 @@
+import { Creator, Genre } from './types';
+
+// Data extracted and normalized from the provided OCR text
+export const CREATORS: Creator[] = [
+  // --- Vloggers ---
+  {
+    id: 'v1',
+    rank: 1,
+    name: 'CarryMinati',
+    handle: '@CarryMinati',
+    genre: Genre.VLOGGERS,
+    subscribers: '45M',
+    bio: 'Indian comedian, gamer, rapper. Known for his roasting videos and comedic skits.',
+    bestContent: 'YouTube vs TikTok: The End',
+    youtubeLink: 'https://www.youtube.com/@CarryMinati',
+    instagramLink: 'https://www.instagram.com/carryminati/',
+    avatarSeed: 101,
+    trending: true
+  },
+  {
+    id: 'v2',
+    rank: 2,
+    name: 'Sourav Joshi Vlogs',
+    handle: '@souravjvlogs',
+    genre: Genre.VLOGGERS,
+    subscribers: '31M',
+    bio: 'Indias leading vlogger known for his daily family vlogs and artistic sketches.',
+    bestContent: 'Piyush ki New Cycle',
+    youtubeLink: 'https://www.youtube.com/@souravjvlogs',
+    instagramLink: 'https://www.instagram.com/souravjoshivlogs/',
+    avatarSeed: 102
+  },
+  {
+    id: 'v3',
+    rank: 3,
+    name: 'Triggered Insaan',
+    handle: '@triggeredinsaan',
+    genre: Genre.VLOGGERS,
+    subscribers: '23.6M',
+    bio: 'A meme who laughs at memes :) Known for reaction videos and family friendly content.',
+    bestContent: 'Storytime videos',
+    youtubeLink: 'https://www.youtube.com/@triggeredinsaan',
+    instagramLink: 'https://www.instagram.com/triggeredinsaan',
+    avatarSeed: 103
+  },
+  {
+    id: 'v4',
+    rank: 4,
+    name: 'Flying Beast',
+    handle: '@FlyingBeast320',
+    genre: Genre.VLOGGERS,
+    subscribers: '9.27M',
+    bio: 'Gaurav Taneja. Pilot, Fitness enthusiast, and law student. Documents family journey.',
+    bestContent: 'Vlogs with Rashid Bhai',
+    youtubeLink: 'https://www.youtube.com/@FlyingBeast320',
+    instagramLink: 'https://www.instagram.com/taneja.gaurav/',
+    avatarSeed: 104
+  },
+
+  // --- Critiqueshub (Tech/News) ---
+  {
+    id: 'c1',
+    rank: 1,
+    name: 'The Lallantop',
+    handle: '@TheLallantop',
+    genre: Genre.CRITIQUES,
+    subscribers: '32.3M',
+    bio: 'Political news, social issues, cinema, and literature analysis in Hindi.',
+    bestContent: 'Political Analysis Series',
+    youtubeLink: 'https://www.youtube.com/@TheLallantop',
+    instagramLink: 'https://www.instagram.com/thelallantop/',
+    avatarSeed: 201,
+    trending: true
+  },
+  {
+    id: 'c2',
+    rank: 2,
+    name: 'Dhruv Rathee',
+    handle: '@DhruvRathee',
+    genre: Genre.CRITIQUES,
+    subscribers: '26.9M',
+    bio: 'Breaking down complex issues in simple words. Educational and political commentary.',
+    bestContent: 'Dictator Series',
+    youtubeLink: 'https://www.youtube.com/@DhruvRathee',
+    instagramLink: 'https://www.instagram.com/dhruvrathee',
+    avatarSeed: 202
+  },
+  {
+    id: 'c3',
+    rank: 3,
+    name: 'Technical Guruji',
+    handle: '@TechnicalGuruji',
+    genre: Genre.CRITIQUES,
+    subscribers: '23.7M',
+    bio: 'One stop destination for tech news, unboxings and gadget reviews in Hindi.',
+    bestContent: 'Sunday Tech Masala',
+    youtubeLink: 'https://www.youtube.com/@TechnicalGuruji',
+    instagramLink: 'https://www.instagram.com/technicalguruji',
+    avatarSeed: 203
+  },
+  {
+    id: 'c4',
+    rank: 4,
+    name: 'Trakin Tech',
+    handle: '@TrakinTech',
+    genre: Genre.CRITIQUES,
+    subscribers: '14.9M',
+    bio: 'Fastest growing tech channel. Smartphone reviews, breaking tech stories.',
+    bestContent: 'Smartphone Unboxings',
+    youtubeLink: 'https://www.youtube.com/@TrakinTech',
+    instagramLink: 'https://www.instagram.com/8ap',
+    avatarSeed: 204
+  },
+
+  // --- Fitness and Health ---
+  {
+    id: 'f1',
+    rank: 1,
+    name: 'Sandeep Maheshwari',
+    handle: '@SandeepSeminars',
+    genre: Genre.FITNESS,
+    subscribers: '28.5M',
+    bio: 'Inspires people to take charge of their lives, mental health and motivation.',
+    bestContent: 'World\'s Biggest Life Changing Seminar',
+    youtubeLink: 'https://www.youtube.com/@SandeepSeminars',
+    instagramLink: 'https://www.instagram.com/sandeep__maheshwari/',
+    avatarSeed: 301
+  },
+  {
+    id: 'f2',
+    rank: 2,
+    name: 'Healthy Hamesha',
+    handle: '@HealthyHamesha',
+    genre: Genre.FITNESS,
+    subscribers: '8.6M',
+    bio: 'Trustworthy medical information, home remedies, and health tips.',
+    bestContent: 'Daily Health Hacks',
+    youtubeLink: 'https://www.youtube.com/@HealthyHamesha',
+    instagramLink: 'https://www.instagram.com/healthyhumesha',
+    avatarSeed: 302
+  },
+  {
+    id: 'f3',
+    rank: 3,
+    name: 'Fit Tuber',
+    handle: '@FitTuber',
+    genre: Genre.FITNESS,
+    subscribers: '7.98M',
+    bio: 'Shares health tips, fitness routines, diet plans, and honest product reviews.',
+    bestContent: 'Best vs Worst Market Products',
+    youtubeLink: 'https://www.youtube.com/@FitTuber',
+    instagramLink: 'https://www.instagram.com/fittuber/',
+    avatarSeed: 303,
+    trending: true
+  },
+  {
+    id: 'f4',
+    rank: 4,
+    name: 'Satvic Movement',
+    handle: '@SatvicMovement',
+    genre: Genre.FITNESS,
+    subscribers: '6.5M',
+    bio: 'Community-driven health revolution. Peak physical, mental, and spiritual well-being.',
+    bestContent: 'The Ultimate Detox',
+    youtubeLink: 'https://www.youtube.com/@SatvicMovement',
+    instagramLink: 'https://www.instagram.com/satvicmovement/',
+    avatarSeed: 304
+  },
+
+  // --- Standup Comedy ---
+  {
+    id: 's1',
+    rank: 1,
+    name: 'Zakir Khan',
+    handle: '@ZakirKhan',
+    genre: Genre.STANDUP,
+    subscribers: '7.8M',
+    bio: 'India\'s biggest stand-up comic. Storytelling style, "Sakht Launda" fame.',
+    bestContent: 'Haq Se Single',
+    youtubeLink: 'https://www.youtube.com/@ZakirKhan',
+    instagramLink: 'https://www.instagram.com/zakirkhan_208/',
+    avatarSeed: 401
+  },
+  {
+    id: 's2',
+    rank: 2,
+    name: 'Anubhav Singh Bassi',
+    handle: '@AnubhavSinghBassi',
+    genre: Genre.STANDUP,
+    subscribers: '5.2M',
+    bio: 'Lawyer turned comedian. Known for "Cheating", "Hostel", and anecdotal comedy.',
+    bestContent: 'Roommate - Stand Up Comedy',
+    youtubeLink: 'https://www.youtube.com/@AnubhavSinghBassi',
+    instagramLink: 'https://www.instagram.com/be_a_bassi/',
+    avatarSeed: 402,
+    trending: true
+  },
+  {
+    id: 's3',
+    rank: 3,
+    name: 'Aakash Gupta',
+    handle: '@AakashGupta',
+    genre: Genre.STANDUP,
+    subscribers: '4.5M',
+    bio: 'Winner of Comicstaan S2. Eccentric performer known for physical comedy.',
+    bestContent: 'Sarojini Nagar',
+    youtubeLink: 'https://www.youtube.com/@AakashGupta',
+    instagramLink: 'https://www.instagram.com/theskygupta/',
+    avatarSeed: 403
+  },
+  {
+    id: 's4',
+    rank: 4,
+    name: 'Samay Raina',
+    handle: '@SamayRainaOfficial',
+    genre: Genre.STANDUP,
+    subscribers: '3.8M',
+    bio: 'Comedian and Chess enthusiast. Co-winner of Comicstaan 2.',
+    bestContent: 'Printing Engineering',
+    youtubeLink: 'https://www.youtube.com/@SamayRainaOfficial',
+    instagramLink: 'https://www.instagram.com/maisamayhoon/',
+    avatarSeed: 404
+  },
+
+  // --- Podcasters ---
+  {
+    id: 'p1',
+    rank: 1,
+    name: 'BeerBiceps',
+    handle: '@beerbiceps',
+    genre: Genre.PODCASTERS,
+    subscribers: '7.5M',
+    bio: 'Ranveer Allahbadia. The Ranveer Show (TRS). Hosts success stories and spirituality.',
+    bestContent: 'Podcast with Dr. S Jaishankar',
+    youtubeLink: 'https://www.youtube.com/@beerbiceps',
+    instagramLink: 'https://www.instagram.com/beerbiceps/',
+    avatarSeed: 501,
+    trending: true
+  },
+  {
+    id: 'p2',
+    rank: 2,
+    name: 'Sandeep Maheshwari',
+    handle: '@SandeepSeminars',
+    genre: Genre.PODCASTERS,
+    subscribers: '28.5M',
+    bio: 'While primarily motivation, his interview sessions function as high-value podcasts.',
+    bestContent: 'Meet The Real Padman',
+    youtubeLink: 'https://www.youtube.com/@SandeepSeminars',
+    instagramLink: 'https://www.instagram.com/sandeep__maheshwari/',
+    avatarSeed: 301
+  },
+  {
+    id: 'p3',
+    rank: 3,
+    name: 'Raj Shamani',
+    handle: '@rajshamani',
+    genre: Genre.PODCASTERS,
+    subscribers: '2.5M',
+    bio: 'Finance and business podcast. Focusing on opportunities in India.',
+    bestContent: 'Figuring Out with Raj Shamani',
+    youtubeLink: 'https://www.youtube.com/@rajshamani',
+    instagramLink: 'https://www.instagram.com/rajshamani/',
+    avatarSeed: 503
+  },
+  {
+    id: 'p4',
+    rank: 4,
+    name: 'Dostcast',
+    handle: '@dostcast',
+    genre: Genre.PODCASTERS,
+    subscribers: '1.2M',
+    bio: 'Conversations with Vinamre. Unfiltered talks with politicians and philosophers.',
+    bestContent: 'Real Talk with Osho Lover',
+    youtubeLink: 'https://www.youtube.com/@dostcast',
+    instagramLink: 'https://www.instagram.com/dostcast/',
+    avatarSeed: 504
+  },
+
+  // --- Cooking ---
+  {
+    id: 'ck1',
+    rank: 1,
+    name: 'Veggie Paaji',
+    handle: '@VeggiePaaji',
+    genre: Genre.COOKING,
+    subscribers: '3.5M',
+    bio: 'Best Indian Food & Street Food from across India. Mumbai, Delhi, Bangalore food.',
+    bestContent: 'Unlimited Thali Challenge',
+    youtubeLink: 'https://www.youtube.com/@VeggiePaaji',
+    instagramLink: 'https://www.instagram.com/veggiepaaji/',
+    avatarSeed: 601
+  },
+  {
+    id: 'ck2',
+    rank: 2,
+    name: 'Foodie We',
+    handle: '@FoodieWe',
+    genre: Genre.COOKING,
+    subscribers: '2.36M',
+    bio: 'Fun, Food, Entertainment & Challenges. Three friends exploring food.',
+    bestContent: 'Maggi Challenge',
+    youtubeLink: 'https://www.youtube.com/@FoodieWe',
+    instagramLink: 'https://www.instagram.com/foodiewe/',
+    avatarSeed: 602
+  },
+  {
+    id: 'ck3',
+    rank: 3,
+    name: 'Cravingsandcalories',
+    handle: '@cravingsandcaloriesvlogs',
+    genre: Genre.COOKING,
+    subscribers: '3.58M',
+    bio: 'Simran and Tushar. Exploring food since 2016 together. Food vlogs.',
+    bestContent: '24 Hour Food Challenge',
+    youtubeLink: 'https://www.youtube.com/@cravingsandcaloriesvlogs',
+    instagramLink: 'https://www.instagram.com/cravingsandcalories',
+    avatarSeed: 603
+  },
+  {
+    id: 'ck4',
+    rank: 4,
+    name: 'Are You Hungry',
+    handle: '@areyouhungry3512',
+    genre: Genre.COOKING,
+    subscribers: '8M',
+    bio: 'Welcome to FOOD HEIST. Street food exploration and bulk cooking videos.',
+    bestContent: 'Making 100kg Biryani',
+    youtubeLink: 'https://www.youtube.com/@areyouhungry3512',
+    instagramLink: 'https://www.instagram.com/are_you_hungry007',
+    avatarSeed: 604
+  }
+];
